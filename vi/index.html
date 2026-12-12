@@ -1,0 +1,949 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trần Ngọc Tiến — Video Editor đa định dạng</title>
+<meta name="description" content="Trần Ngọc Tiến, video editor đa định dạng: quảng cáo performance, video B2B viral, phim thương hiệu mỹ phẩm và dây chuyền video AI.">
+<meta property="og:title" content="Trần Ngọc Tiến — Video Editor đa định dạng">
+<meta property="og:description" content="Một editor. Mọi định dạng video ngắn. Video 1,5 triệu view, 100 triệu đồng từ một quảng cáo, tới 18 video mỗi ngày.">
+<meta property="og:image" content="../img/portrait.jpg">
+<link rel="alternate" hreflang="en" href="https://trngoctien0505-oss.github.io/">
+<link rel="alternate" hreflang="vi" href="https://trngoctien0505-oss.github.io/vi/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F5F8FF}
+a{color:#172447;text-decoration:none}a:hover{color:#2D5BFF}
+@keyframes rise{from{opacity:0;transform:translateY(44px)}to{opacity:1;transform:none}}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.up{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+.track{animation:marquee 40s linear infinite}.rev{animation-direction:reverse}.strip:hover .track{animation-play-state:paused}
+.spin{animation:spin 16s linear infinite}
+@supports (animation-timeline: view()){.rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 26%}}
+.lift{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}.lift:hover{transform:translateY(-8px);box-shadow:0 24px 44px -22px rgba(45,91,255,.45)}
+.lift img{transition:transform .6s cubic-bezier(.2,.8,.2,1)}.lift:hover img{transform:scale(1.05)}
+.btn{transition:transform .25s,box-shadow .25s}.btn:hover{transform:translateY(-2px);box-shadow:0 12px 24px -12px rgba(45,91,255,.6)}
+@keyframes orbit{0%,8%{transform:translateX(0) scale(1.12);z-index:5;opacity:1}20%{transform:translateX(150px) scale(.8);z-index:4;opacity:.95}40%{transform:translateX(90px) scale(.6);z-index:2;opacity:.55}60%{transform:translateX(-90px) scale(.6);z-index:1;opacity:.55}80%{transform:translateX(-150px) scale(.8);z-index:3;opacity:.95}92%,100%{transform:translateX(0) scale(1.12);z-index:5;opacity:1}}
+.orb{animation:orbit 15s cubic-bezier(.6,0,.4,1) infinite}
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.14) translateY(-2%)}}@keyframes fill{from{width:0}to{width:100%}}
+.on .kb{animation:kb 5s ease-out forwards}.on .bar{animation:fill 5s linear forwards}.on .pulse{animation:rise .5s both}
+@media (prefers-reduced-motion:reduce){.orb{animation-duration:22s}.track{animation-duration:70s}.spin{animation-duration:30s}}
+</style>
+<style>html{scroll-behavior:smooth}</style>
+</head>
+<body>
+<div style="background: #F5F8FF; color: #172447; font-family: Inter, system-ui, sans-serif; overflow: hidden">
+
+<header style="max-width: 1240px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
+<a href="#top" style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 21px; letter-spacing: -0.02em">tien<span style="color: #2D5BFF">.</span>video</a>
+<nav style="display: flex; flex-wrap: wrap; gap: 4px; font-size: 15px; font-weight: 500">
+<a href="#skills" style="padding: 10px 14px">Tôi làm gì</a>
+<a href="#viral" style="padding: 10px 14px">Video viral</a>
+<a href="#experience" style="padding: 10px 14px">Kinh nghiệm</a>
+<a href="../" lang="en" style="padding: 10px 14px; font-weight: 600; color: #2D5BFF">English</a>
+<a class="btn" href="#contact" style="padding: 10px 20px; border-radius: 999px; background: #2D5BFF; color: #FFFFFF">Liên hệ</a>
+</nav>
+</header>
+
+<section id="top" style="max-width: 1240px; margin: 0 auto; padding: 32px 32px 56px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 26px">
+<p class="up" style="margin: 0; display: inline-flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 600; color: #1E44D6"><span style="width: 10px; height: 10px; border-radius: 50%; background: #1FB36B"></span>Sẵn sàng làm việc từ xa · Hà Nội</p>
+<h1 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(48px, 7.2vw, 100px); line-height: 0.95; letter-spacing: -0.04em">
+<span class="up" style="display: block; animation-delay: .08s">Một editor.</span>
+<span class="up" style="display: block; animation-delay: .18s"><span style="color: #2D5BFF">Mọi</span> định dạng</span>
+<span class="up" style="display: block; animation-delay: .28s">video ngắn.</span>
+</h1>
+<p class="up" style="margin: 0; max-width: 580px; font-size: 19px; line-height: 1.6; color: #3E4A6B; animation-delay: .4s">Tôi là Trần Ngọc Tiến, video editor đa định dạng. Tôi không đứng yên ở một mảng: dựng quảng cáo performance ra đơn, clip viral lan xa, phim thương hiệu quay studio, và vận hành dây chuyền AI xuất tới 18 video mỗi ngày.</p>
+<div class="up" style="display: flex; flex-wrap: wrap; gap: 12px; animation-delay: .5s">
+<a class="btn" href="mailto:trngoctien0505@gmail.com" style="display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 26px; border-radius: 999px; background: #2D5BFF; color: #FFFFFF; font-weight: 600; font-size: 16px">Bắt đầu dự án →</a>
+<a class="btn" href="#viral" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; border-radius: 999px; background: #FFFFFF; border: 1.5px solid #C9D5F5; font-weight: 600; font-size: 16px">Xem video viral</a>
+</div>
+</div>
+<div style="flex: 1 1 400px; position: relative; height: 540px; min-width: 300px">
+<div class="orb" style="position: absolute; left: 50%; top: 50%; width: 230px; margin: -170px 0 0 -115px; border-radius: 24px; overflow: hidden; border: 5px solid #FFFFFF; background: #DCE5FF; box-shadow: 0 26px 50px -22px rgba(23,36,71,.4); animation-delay: 0s">
+<img src="../img/portrait.jpg" alt="Chân dung Trần Ngọc Tiến" style="display: block; width: 100%; aspect-ratio: 3 / 4.2; object-fit: cover; object-position: top">
+</div>
+<div class="orb" style="position: absolute; left: 50%; top: 50%; width: 230px; margin: -170px 0 0 -115px; border-radius: 24px; overflow: hidden; border: 5px solid #FFFFFF; background: #DCE5FF; box-shadow: 0 26px 50px -22px rgba(23,36,71,.4); animation-delay: -3s">
+<video src="../img/c-parking.mp4" autoplay muted loop playsinline preload="auto" aria-label="Clip: robot đỗ xe tự động" style="display: block; width: 100%; aspect-ratio: 3 / 4.2; object-fit: cover"></video>
+</div>
+<div class="orb" style="position: absolute; left: 50%; top: 50%; width: 230px; margin: -170px 0 0 -115px; border-radius: 24px; overflow: hidden; border: 5px solid #FFFFFF; background: #DCE5FF; box-shadow: 0 26px 50px -22px rgba(23,36,71,.4); animation-delay: -6s">
+<video src="../img/c-table.mp4" autoplay muted loop playsinline preload="auto" aria-label="Clip: xưởng bàn tròn inox gấp" style="display: block; width: 100%; aspect-ratio: 3 / 4.2; object-fit: cover"></video>
+</div>
+<div class="orb" style="position: absolute; left: 50%; top: 50%; width: 230px; margin: -170px 0 0 -115px; border-radius: 24px; overflow: hidden; border: 5px solid #FFFFFF; background: #DCE5FF; box-shadow: 0 26px 50px -22px rgba(23,36,71,.4); animation-delay: -9s">
+<video src="../img/c-antidrone.mp4" autoplay muted loop playsinline preload="auto" aria-label="Clip: thiết bị chống drone" style="display: block; width: 100%; aspect-ratio: 3 / 4.2; object-fit: cover"></video>
+</div>
+<div class="orb" style="position: absolute; left: 50%; top: 50%; width: 230px; margin: -170px 0 0 -115px; border-radius: 24px; overflow: hidden; border: 5px solid #FFFFFF; background: #DCE5FF; box-shadow: 0 26px 50px -22px rgba(23,36,71,.4); animation-delay: -12s">
+<video src="../img/c-glass.mp4" autoplay muted loop playsinline preload="auto" aria-label="Clip: drone rửa kính" style="display: block; width: 100%; aspect-ratio: 3 / 4.2; object-fit: cover"></video>
+</div>
+<div class="up" style="position: absolute; left: 4%; top: 18px; z-index: 9; background: #DDF77A; color: #263300; border-radius: 16px; padding: 12px 16px; display: flex; flex-direction: column; gap: 2px; animation-delay: .7s">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 28px; line-height: 1">1.5M</span>
+<span style="font-size: 13px">lượt xem, video top</span>
+</div>
+<div style="position: absolute; right: 4%; bottom: 6px; z-index: 9; width: 118px; height: 118px; border-radius: 50%; background: #2D5BFF; display: flex; align-items: center; justify-content: center">
+<svg class="spin" viewBox="0 0 120 120" width="108" height="108" aria-hidden="true" style="position: absolute"><defs><path id="ring" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"></path></defs><text style="font: 600 11px Inter, sans-serif; letter-spacing: 3px; fill: #FFFFFF"><textPath href="#ring">ĐA ĐỊNH DẠNG · AI · 18 VIDEO/NGÀY ·</textPath></text></svg>
+<svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" fill="#DDF77A"><path d="M8 5v14l11-7z"></path></svg>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1240px; margin: 0 auto; padding: 0 32px 64px">
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+
+<div class="rv" style="flex: 1 1 220px; min-width: 0; padding: 22px 24px; border-radius: 22px; background: #2D5BFF; color: #FFFFFF; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 46px; line-height: 1; letter-spacing: -0.03em">1.5M</span>
+<span style="font-size: 15px; line-height: 1.4">lượt xem ở video top của tôi</span>
+</div>
+
+
+<div class="rv" style="flex: 1 1 220px; min-width: 0; padding: 22px 24px; border-radius: 22px; background: #DDF77A; color: #263300; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 46px; line-height: 1; letter-spacing: -0.03em">12</span>
+<span style="font-size: 15px; line-height: 1.4">dạng video, từ TVC đến clip bắt trend</span>
+</div>
+
+
+<div class="rv" style="flex: 1 1 220px; min-width: 0; padding: 22px 24px; border-radius: 22px; background: #FFFFFF; color: #172447; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 46px; line-height: 1; letter-spacing: -0.03em">100tr₫</span>
+<span style="font-size: 15px; line-height: 1.4">doanh số từ một video quảng cáo</span>
+</div>
+
+
+<div class="rv" style="flex: 1 1 220px; min-width: 0; padding: 22px 24px; border-radius: 22px; background: #E6EDFF; color: #172447; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 46px; line-height: 1; letter-spacing: -0.03em">18/ngày</span>
+<span style="font-size: 15px; line-height: 1.4">video hoàn chỉnh lúc cao điểm</span>
+</div>
+
+</div>
+</section>
+
+<div style="background: #DDF77A; color: #172447; padding: 18px 0; transform: rotate(-1.2deg); margin: 0 -20px">
+<div class="track" style="display: flex; width: max-content">
+
+<span style="display: inline-flex; align-items: center; gap: 26px; padding-right: 26px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px; white-space: nowrap">Robot đỗ xe 389K<span style="color: #2D5BFF">✦</span></span>
+
+
+<span style="display: inline-flex; align-items: center; gap: 26px; padding-right: 26px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px; white-space: nowrap">Chống drone 347K<span style="color: #2D5BFF">✦</span></span>
+
+
+<span style="display: inline-flex; align-items: center; gap: 26px; padding-right: 26px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px; white-space: nowrap">Động cơ điện 342K<span style="color: #2D5BFF">✦</span></span>
+
+
+<span style="display: inline-flex; align-items: center; gap: 26px; padding-right: 26px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px; white-space: nowrap">Cabin máy xúc 5G 321K<span style="color: #2D5BFF">✦</span></span>
+
+
+<span style="display: inline-flex; align-items: center; gap: 26px; padding-right: 26px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px; white-space: nowrap">Sàn phao nổi 302K<span style="color: #2D5BFF">✦</span></span>
+
+
+<span style="display: inline-flex; align-items: center; gap: 26px; padding-right: 26px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px; white-space: nowrap">Mưa hoa giấy 243K<span style="color: #2D5BFF">✦</span></span>
+
+
+<span style="display: inline-flex; align-items: center; gap: 26px; padding-right: 26px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px; white-space: nowrap">Tàu xả mồi 197K<span style="color: #2D5BFF">✦</span></span>
+
+
+<span style="display: inline-flex; align-items: center; gap: 26px; padding-right: 26px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px; white-space: nowrap">Bằng lái flycam 193K<span style="color: #2D5BFF">✦</span></span>
+
+
+<span style="display: inline-flex; align-items: center; gap: 26px; padding-right: 26px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px; white-space: nowrap">Phun sương 192K<span style="color: #2D5BFF">✦</span></span>
+
+
+<span style="display: inline-flex; align-items: center; gap: 26px; padding-right: 26px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px; white-space: nowrap">Tay gắp robot 186K<span style="color: #2D5BFF">✦</span></span>
+
+
+<span style="display: inline-flex; align-items: center; gap: 26px; padding-right: 26px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px; white-space: nowrap">Robot đỗ xe 389K<span style="color: #2D5BFF">✦</span></span>
+
+
+<span style="display: inline-flex; align-items: center; gap: 26px; padding-right: 26px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px; white-space: nowrap">Chống drone 347K<span style="color: #2D5BFF">✦</span></span>
+
+
+<span style="display: inline-flex; align-items: center; gap: 26px; padding-right: 26px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px; white-space: nowrap">Động cơ điện 342K<span style="color: #2D5BFF">✦</span></span>
+
+
+<span style="display: inline-flex; align-items: center; gap: 26px; padding-right: 26px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px; white-space: nowrap">Cabin máy xúc 5G 321K<span style="color: #2D5BFF">✦</span></span>
+
+
+<span style="display: inline-flex; align-items: center; gap: 26px; padding-right: 26px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px; white-space: nowrap">Sàn phao nổi 302K<span style="color: #2D5BFF">✦</span></span>
+
+
+<span style="display: inline-flex; align-items: center; gap: 26px; padding-right: 26px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px; white-space: nowrap">Mưa hoa giấy 243K<span style="color: #2D5BFF">✦</span></span>
+
+
+<span style="display: inline-flex; align-items: center; gap: 26px; padding-right: 26px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px; white-space: nowrap">Tàu xả mồi 197K<span style="color: #2D5BFF">✦</span></span>
+
+
+<span style="display: inline-flex; align-items: center; gap: 26px; padding-right: 26px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px; white-space: nowrap">Bằng lái flycam 193K<span style="color: #2D5BFF">✦</span></span>
+
+
+<span style="display: inline-flex; align-items: center; gap: 26px; padding-right: 26px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px; white-space: nowrap">Phun sương 192K<span style="color: #2D5BFF">✦</span></span>
+
+
+<span style="display: inline-flex; align-items: center; gap: 26px; padding-right: 26px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px; white-space: nowrap">Tay gắp robot 186K<span style="color: #2D5BFF">✦</span></span>
+
+</div>
+</div>
+
+<section id="skills" style="max-width: 1240px; margin: 0 auto; padding: 104px 32px 32px; display: flex; flex-direction: column; gap: 36px">
+<div class="rv" style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+<span style="font-size: 14px; font-weight: 600; color: #2D5BFF">Tôi làm gì</span>
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(36px, 5vw, 64px); line-height: 1; letter-spacing: -0.035em">Bốn mảng tôi mạnh nhất</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3E4A6B">Thương hiệu hiếm khi chỉ cần một kiểu video. Tôi làm được cả bán hàng, giải trí, sản xuất lẫn tự động hoá, và mảng nào cũng có số liệu chứng minh.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px">
+
+<a class="lift rv" href="#lane-1" style="display: flex; flex-direction: column; gap: 14px; padding: 26px 24px; border-radius: 24px; background: #FFFFFF; border: 1px solid #DCE4F7">
+<span style="width: 48px; height: 48px; border-radius: 14px; background: #E6EDFF; color: #2D5BFF; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 20px">01</span>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 24px; letter-spacing: -0.01em">Quảng cáo performance</span>
+<span style="font-size: 15px; line-height: 1.5; color: #56627F">Quảng cáo TikTok Shop xoay quanh nỗi đau khách hàng, upsell và bằng chứng trước/sau.</span>
+<span style="margin-top: auto; display: flex; justify-content: space-between; align-items: baseline; padding-top: 14px; border-top: 1px solid #E6EDFF"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px; color: #2D5BFF">100tr₫</span><span style="font-size: 13px; color: #56627F">từ một video</span></span>
+</a>
+
+
+<a class="lift rv" href="#lane-2" style="display: flex; flex-direction: column; gap: 14px; padding: 26px 24px; border-radius: 24px; background: #FFFFFF; border: 1px solid #DCE4F7">
+<span style="width: 48px; height: 48px; border-radius: 14px; background: #E6EDFF; color: #2D5BFF; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 20px">02</span>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 24px; letter-spacing: -0.01em">Video ngắn viral</span>
+<span style="font-size: 15px; line-height: 1.5; color: #56627F">Clip sản phẩm lạ và cảnh xưởng với hook giữ chân 3 giây đầu.</span>
+<span style="margin-top: auto; display: flex; justify-content: space-between; align-items: baseline; padding-top: 14px; border-top: 1px solid #E6EDFF"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px; color: #2D5BFF">1.5M</span><span style="font-size: 13px; color: #56627F">lượt xem cao nhất</span></span>
+</a>
+
+
+<a class="lift rv" href="#lane-3" style="display: flex; flex-direction: column; gap: 14px; padding: 26px 24px; border-radius: 24px; background: #FFFFFF; border: 1px solid #DCE4F7">
+<span style="width: 48px; height: 48px; border-radius: 14px; background: #E6EDFF; color: #2D5BFF; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 20px">03</span>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 24px; letter-spacing: -0.01em">Thương hiệu và studio</span>
+<span style="font-size: 15px; line-height: 1.5; color: #56627F">Ánh sáng, quay, hướng dẫn diễn viên và 12 dạng video thương hiệu.</span>
+<span style="margin-top: auto; display: flex; justify-content: space-between; align-items: baseline; padding-top: 14px; border-top: 1px solid #E6EDFF"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px; color: #2D5BFF">12</span><span style="font-size: 13px; color: #56627F">dạng đã làm</span></span>
+</a>
+
+
+<a class="lift rv" href="#lane-4" style="display: flex; flex-direction: column; gap: 14px; padding: 26px 24px; border-radius: 24px; background: #FFFFFF; border: 1px solid #DCE4F7">
+<span style="width: 48px; height: 48px; border-radius: 14px; background: #E6EDFF; color: #2D5BFF; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 20px">04</span>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 24px; letter-spacing: -0.01em">Dây chuyền video AI</span>
+<span style="font-size: 15px; line-height: 1.5; color: #56627F">Claude, Codex và giọng đọc AI ghép thành dây chuyền sản xuất hằng ngày.</span>
+<span style="margin-top: auto; display: flex; justify-content: space-between; align-items: baseline; padding-top: 14px; border-top: 1px solid #E6EDFF"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px; color: #2D5BFF">18/ngày</span><span style="font-size: 13px; color: #56627F">sản lượng cao điểm</span></span>
+</a>
+
+</div>
+</section>
+
+<section id="viral" style="margin-top: 96px; background: #E6EDFF; padding: 88px 0">
+<div class="rv" style="max-width: 1240px; margin: 0 auto; padding: 0 32px 36px; display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between; align-items: flex-end">
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px">
+<span style="font-size: 14px; font-weight: 600; color: #2D5BFF">Video viral</span>
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(36px, 5vw, 64px); line-height: 1; letter-spacing: -0.035em">Viral là thói quen, không phải ăn may</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3E4A6B">Content xưởng kéo hàng trăm nghìn lượt xem, cùng dải nội dung rộng: B2B nguồn hàng và logistics, cộng thêm TVC, teaser ra mắt và quảng cáo performance cho thương hiệu mỹ phẩm.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="padding: 8px 14px; border-radius: 999px; background: #2D5BFF; color: #FFFFFF; font-size: 14px; font-weight: 600">Video ngắn viral</span>
+<span style="padding: 8px 14px; border-radius: 999px; background: #FFFFFF; font-size: 14px; font-weight: 600">B2B · Nguồn hàng xưởng</span>
+<span style="padding: 8px 14px; border-radius: 999px; background: #FFFFFF; font-size: 14px; font-weight: 600">B2B · Vận chuyển</span>
+<span style="padding: 8px 14px; border-radius: 999px; background: #DDF77A; color: #263300; font-size: 14px; font-weight: 600">Làm đẹp · Mỹ phẩm</span>
+</div>
+</div>
+<a class="btn" href="https://www.tiktok.com/@cnbuy_app" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 999px; background: #FFFFFF; font-weight: 600">Mở kênh ↗</a>
+</div>
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 32px 14px; display: flex; justify-content: space-between; font-size: 14px; font-weight: 600; color: #3E4A6B"><span>B2B · Nguồn hàng xưởng Trung Quốc cho chủ kinh doanh Việt</span><span style="color: #2D5BFF">CNBUY</span></div>
+<div class="strip" data-play="s1" style="overflow: hidden">
+<div class="track" style="display: flex; width: max-content; gap: 14px; padding: 6px 7px 18px">
+
+<a class="lift" href="https://www.tiktok.com/@cnbuy_app/video/7699718045840772359" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF">
+<video class="kb" src="../img/c-desk.mp4" poster="../img/cnbuy-1-5m.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ảnh bìa video: Mùa thi: bàn học tròn" style="display: block; width: 100%; aspect-ratio: 3 / 3.8; object-fit: cover; object-position: top"></video>
+<span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #DDF77A"></span>
+<span style="position: absolute; top: 8px; left: 8px; background: #DDF77A; color: #263300; border-radius: 999px; padding: 5px 11px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 15px">▶ 1.5M</span>
+</div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Mùa thi: bàn học tròn</span>
+</a>
+
+
+<a class="lift" href="https://www.tiktok.com/@cnbuy_app" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF">
+<video class="kb" src="../img/c-parking.mp4" poster="../img/v-parking.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ảnh bìa video: Robot đỗ xe tự động" style="display: block; width: 100%; aspect-ratio: 3 / 3.8; object-fit: cover; object-position: top"></video>
+<span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #DDF77A"></span>
+<span style="position: absolute; top: 8px; left: 8px; background: #2D5BFF; color: #FFFFFF; border-radius: 999px; padding: 5px 11px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 15px">▶ 389K</span>
+</div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Robot đỗ xe tự động</span>
+</a>
+
+
+<a class="lift" href="https://www.tiktok.com/@cnbuy_app" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF">
+<video class="kb" src="../img/c-antidrone.mp4" poster="../img/v-antiflycam.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ảnh bìa video: Thiết bị chống drone" style="display: block; width: 100%; aspect-ratio: 3 / 3.8; object-fit: cover; object-position: top"></video>
+<span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #DDF77A"></span>
+<span style="position: absolute; top: 8px; left: 8px; background: #2D5BFF; color: #FFFFFF; border-radius: 999px; padding: 5px 11px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 15px">▶ 347K</span>
+</div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Thiết bị chống drone</span>
+</a>
+
+
+<a class="lift" href="https://www.tiktok.com/@cnbuy_app/video/7700174183648480532" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF">
+<video class="kb" src="../img/c-motor.mp4" poster="../img/cnbuy-motor.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ảnh bìa video: Xưởng động cơ xe điện" style="display: block; width: 100%; aspect-ratio: 3 / 3.8; object-fit: cover; object-position: top"></video>
+<span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #DDF77A"></span>
+<span style="position: absolute; top: 8px; left: 8px; background: #2D5BFF; color: #FFFFFF; border-radius: 999px; padding: 5px 11px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 15px">▶ 342K</span>
+</div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Xưởng động cơ xe điện</span>
+</a>
+
+
+<a class="lift" href="https://www.tiktok.com/@cnbuy_app" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF">
+<video class="kb" src="" poster="../img/v-cabin5g.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ảnh bìa video: Cabin máy xúc điều khiển 5G" style="display: block; width: 100%; aspect-ratio: 3 / 3.8; object-fit: cover; object-position: top"></video>
+<span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #DDF77A"></span>
+<span style="position: absolute; top: 8px; left: 8px; background: #2D5BFF; color: #FFFFFF; border-radius: 999px; padding: 5px 11px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 15px">▶ 321K</span>
+</div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Cabin máy xúc điều khiển 5G</span>
+</a>
+
+
+<a class="lift" href="https://www.tiktok.com/@cnbuy_app" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF">
+<video class="kb" src="../img/c-pontoon.mp4" poster="../img/v-pontoon.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ảnh bìa video: Sàn phao nổi" style="display: block; width: 100%; aspect-ratio: 3 / 3.8; object-fit: cover; object-position: top"></video>
+<span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #DDF77A"></span>
+<span style="position: absolute; top: 8px; left: 8px; background: #2D5BFF; color: #FFFFFF; border-radius: 999px; padding: 5px 11px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 15px">▶ 302K</span>
+</div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Sàn phao nổi</span>
+</a>
+
+
+<a class="lift" href="https://www.tiktok.com/@cnbuy_app" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF">
+<video class="kb" src="" poster="../img/v-confetti.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ảnh bìa video: Máy bắn mưa hoa giấy" style="display: block; width: 100%; aspect-ratio: 3 / 3.8; object-fit: cover; object-position: top"></video>
+<span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #DDF77A"></span>
+<span style="position: absolute; top: 8px; left: 8px; background: #2D5BFF; color: #FFFFFF; border-radius: 999px; padding: 5px 11px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 15px">▶ 243K</span>
+</div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Máy bắn mưa hoa giấy</span>
+</a>
+
+
+<a class="lift" href="https://www.tiktok.com/@cnbuy_app" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF">
+<video class="kb" src="" poster="../img/v-baitboat.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ảnh bìa video: Tàu xả mồi điều khiển" style="display: block; width: 100%; aspect-ratio: 3 / 3.8; object-fit: cover; object-position: top"></video>
+<span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #DDF77A"></span>
+<span style="position: absolute; top: 8px; left: 8px; background: #2D5BFF; color: #FFFFFF; border-radius: 999px; padding: 5px 11px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 15px">▶ 197K</span>
+</div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Tàu xả mồi điều khiển</span>
+</a>
+
+
+<a class="lift" href="https://www.tiktok.com/@cnbuy_app" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF">
+<video class="kb" src="" poster="../img/v-dronelicense.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ảnh bìa video: Thi bằng lái flycam" style="display: block; width: 100%; aspect-ratio: 3 / 3.8; object-fit: cover; object-position: top"></video>
+<span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #DDF77A"></span>
+<span style="position: absolute; top: 8px; left: 8px; background: #2D5BFF; color: #FFFFFF; border-radius: 999px; padding: 5px 11px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 15px">▶ 193K</span>
+</div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Thi bằng lái flycam</span>
+</a>
+
+
+<a class="lift" href="https://www.tiktok.com/@cnbuy_app/video/7700960443455655175" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF">
+<video class="kb" src="../img/c-mist.mp4" poster="../img/cnbuy-mist.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ảnh bìa video: Hệ thống phun sương" style="display: block; width: 100%; aspect-ratio: 3 / 3.8; object-fit: cover; object-position: top"></video>
+<span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #DDF77A"></span>
+<span style="position: absolute; top: 8px; left: 8px; background: #2D5BFF; color: #FFFFFF; border-radius: 999px; padding: 5px 11px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 15px">▶ 192K</span>
+</div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Hệ thống phun sương</span>
+</a>
+
+
+<a class="lift" href="https://www.tiktok.com/@cnbuy_app" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF">
+<video class="kb" src="../img/c-gripper.mp4" poster="../img/v-robotarm.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ảnh bìa video: Tay gắp robot công nghiệp" style="display: block; width: 100%; aspect-ratio: 3 / 3.8; object-fit: cover; object-position: top"></video>
+<span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #DDF77A"></span>
+<span style="position: absolute; top: 8px; left: 8px; background: #2D5BFF; color: #FFFFFF; border-radius: 999px; padding: 5px 11px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 15px">▶ 186K</span>
+</div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Tay gắp robot công nghiệp</span>
+</a>
+
+
+<a class="lift" href="https://www.tiktok.com/@cnbuy_app/video/7702759160630234388" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF">
+<video class="kb" src="../img/c-textile.mp4" poster="../img/cnbuy-fabric.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ảnh bìa video: Xưởng vải dệt" style="display: block; width: 100%; aspect-ratio: 3 / 3.8; object-fit: cover; object-position: top"></video>
+<span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #DDF77A"></span>
+<span style="position: absolute; top: 8px; left: 8px; background: #2D5BFF; color: #FFFFFF; border-radius: 999px; padding: 5px 11px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 15px">▶ 101K</span>
+</div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Xưởng vải dệt</span>
+</a>
+
+
+<a class="lift" href="https://www.tiktok.com/@cnbuy_app/video/7699736518205738258" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF">
+<video class="kb" src="../img/c-scooter.mp4" poster="../img/cnbuy-scooter.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ảnh bìa video: Xe điện gấp gọn" style="display: block; width: 100%; aspect-ratio: 3 / 3.8; object-fit: cover; object-position: top"></video>
+<span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #DDF77A"></span>
+<span style="position: absolute; top: 8px; left: 8px; background: #2D5BFF; color: #FFFFFF; border-radius: 999px; padding: 5px 11px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 15px">▶ 75K</span>
+</div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Xe điện gấp gọn</span>
+</a>
+
+
+<a class="lift" href="https://www.tiktok.com/@cnbuy_app/video/7699718045840772359" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF">
+<video class="kb" src="../img/c-desk.mp4" poster="../img/cnbuy-1-5m.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ảnh bìa video: Mùa thi: bàn học tròn" style="display: block; width: 100%; aspect-ratio: 3 / 3.8; object-fit: cover; object-position: top"></video>
+<span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #DDF77A"></span>
+<span style="position: absolute; top: 8px; left: 8px; background: #DDF77A; color: #263300; border-radius: 999px; padding: 5px 11px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 15px">▶ 1.5M</span>
+</div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Mùa thi: bàn học tròn</span>
+</a>
+
+
+<a class="lift" href="https://www.tiktok.com/@cnbuy_app" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF">
+<video class="kb" src="../img/c-parking.mp4" poster="../img/v-parking.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ảnh bìa video: Robot đỗ xe tự động" style="display: block; width: 100%; aspect-ratio: 3 / 3.8; object-fit: cover; object-position: top"></video>
+<span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #DDF77A"></span>
+<span style="position: absolute; top: 8px; left: 8px; background: #2D5BFF; color: #FFFFFF; border-radius: 999px; padding: 5px 11px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 15px">▶ 389K</span>
+</div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Robot đỗ xe tự động</span>
+</a>
+
+
+<a class="lift" href="https://www.tiktok.com/@cnbuy_app" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF">
+<video class="kb" src="../img/c-antidrone.mp4" poster="../img/v-antiflycam.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ảnh bìa video: Thiết bị chống drone" style="display: block; width: 100%; aspect-ratio: 3 / 3.8; object-fit: cover; object-position: top"></video>
+<span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #DDF77A"></span>
+<span style="position: absolute; top: 8px; left: 8px; background: #2D5BFF; color: #FFFFFF; border-radius: 999px; padding: 5px 11px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 15px">▶ 347K</span>
+</div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Thiết bị chống drone</span>
+</a>
+
+
+<a class="lift" href="https://www.tiktok.com/@cnbuy_app/video/7700174183648480532" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF">
+<video class="kb" src="../img/c-motor.mp4" poster="../img/cnbuy-motor.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ảnh bìa video: Xưởng động cơ xe điện" style="display: block; width: 100%; aspect-ratio: 3 / 3.8; object-fit: cover; object-position: top"></video>
+<span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #DDF77A"></span>
+<span style="position: absolute; top: 8px; left: 8px; background: #2D5BFF; color: #FFFFFF; border-radius: 999px; padding: 5px 11px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 15px">▶ 342K</span>
+</div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Xưởng động cơ xe điện</span>
+</a>
+
+
+<a class="lift" href="https://www.tiktok.com/@cnbuy_app" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF">
+<video class="kb" src="" poster="../img/v-cabin5g.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ảnh bìa video: Cabin máy xúc điều khiển 5G" style="display: block; width: 100%; aspect-ratio: 3 / 3.8; object-fit: cover; object-position: top"></video>
+<span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #DDF77A"></span>
+<span style="position: absolute; top: 8px; left: 8px; background: #2D5BFF; color: #FFFFFF; border-radius: 999px; padding: 5px 11px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 15px">▶ 321K</span>
+</div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Cabin máy xúc điều khiển 5G</span>
+</a>
+
+
+<a class="lift" href="https://www.tiktok.com/@cnbuy_app" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF">
+<video class="kb" src="../img/c-pontoon.mp4" poster="../img/v-pontoon.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ảnh bìa video: Sàn phao nổi" style="display: block; width: 100%; aspect-ratio: 3 / 3.8; object-fit: cover; object-position: top"></video>
+<span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #DDF77A"></span>
+<span style="position: absolute; top: 8px; left: 8px; background: #2D5BFF; color: #FFFFFF; border-radius: 999px; padding: 5px 11px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 15px">▶ 302K</span>
+</div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Sàn phao nổi</span>
+</a>
+
+
+<a class="lift" href="https://www.tiktok.com/@cnbuy_app" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF">
+<video class="kb" src="" poster="../img/v-confetti.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ảnh bìa video: Máy bắn mưa hoa giấy" style="display: block; width: 100%; aspect-ratio: 3 / 3.8; object-fit: cover; object-position: top"></video>
+<span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #DDF77A"></span>
+<span style="position: absolute; top: 8px; left: 8px; background: #2D5BFF; color: #FFFFFF; border-radius: 999px; padding: 5px 11px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 15px">▶ 243K</span>
+</div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Máy bắn mưa hoa giấy</span>
+</a>
+
+
+<a class="lift" href="https://www.tiktok.com/@cnbuy_app" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF">
+<video class="kb" src="" poster="../img/v-baitboat.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ảnh bìa video: Tàu xả mồi điều khiển" style="display: block; width: 100%; aspect-ratio: 3 / 3.8; object-fit: cover; object-position: top"></video>
+<span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #DDF77A"></span>
+<span style="position: absolute; top: 8px; left: 8px; background: #2D5BFF; color: #FFFFFF; border-radius: 999px; padding: 5px 11px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 15px">▶ 197K</span>
+</div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Tàu xả mồi điều khiển</span>
+</a>
+
+
+<a class="lift" href="https://www.tiktok.com/@cnbuy_app" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF">
+<video class="kb" src="" poster="../img/v-dronelicense.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ảnh bìa video: Thi bằng lái flycam" style="display: block; width: 100%; aspect-ratio: 3 / 3.8; object-fit: cover; object-position: top"></video>
+<span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #DDF77A"></span>
+<span style="position: absolute; top: 8px; left: 8px; background: #2D5BFF; color: #FFFFFF; border-radius: 999px; padding: 5px 11px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 15px">▶ 193K</span>
+</div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Thi bằng lái flycam</span>
+</a>
+
+
+<a class="lift" href="https://www.tiktok.com/@cnbuy_app/video/7700960443455655175" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF">
+<video class="kb" src="../img/c-mist.mp4" poster="../img/cnbuy-mist.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ảnh bìa video: Hệ thống phun sương" style="display: block; width: 100%; aspect-ratio: 3 / 3.8; object-fit: cover; object-position: top"></video>
+<span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #DDF77A"></span>
+<span style="position: absolute; top: 8px; left: 8px; background: #2D5BFF; color: #FFFFFF; border-radius: 999px; padding: 5px 11px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 15px">▶ 192K</span>
+</div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Hệ thống phun sương</span>
+</a>
+
+
+<a class="lift" href="https://www.tiktok.com/@cnbuy_app" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF">
+<video class="kb" src="../img/c-gripper.mp4" poster="../img/v-robotarm.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ảnh bìa video: Tay gắp robot công nghiệp" style="display: block; width: 100%; aspect-ratio: 3 / 3.8; object-fit: cover; object-position: top"></video>
+<span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #DDF77A"></span>
+<span style="position: absolute; top: 8px; left: 8px; background: #2D5BFF; color: #FFFFFF; border-radius: 999px; padding: 5px 11px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 15px">▶ 186K</span>
+</div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Tay gắp robot công nghiệp</span>
+</a>
+
+
+<a class="lift" href="https://www.tiktok.com/@cnbuy_app/video/7702759160630234388" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF">
+<video class="kb" src="../img/c-textile.mp4" poster="../img/cnbuy-fabric.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ảnh bìa video: Xưởng vải dệt" style="display: block; width: 100%; aspect-ratio: 3 / 3.8; object-fit: cover; object-position: top"></video>
+<span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #DDF77A"></span>
+<span style="position: absolute; top: 8px; left: 8px; background: #2D5BFF; color: #FFFFFF; border-radius: 999px; padding: 5px 11px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 15px">▶ 101K</span>
+</div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Xưởng vải dệt</span>
+</a>
+
+
+<a class="lift" href="https://www.tiktok.com/@cnbuy_app/video/7699736518205738258" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF">
+<video class="kb" src="../img/c-scooter.mp4" poster="../img/cnbuy-scooter.jpg" autoplay muted loop playsinline preload="auto" aria-label="Ảnh bìa video: Xe điện gấp gọn" style="display: block; width: 100%; aspect-ratio: 3 / 3.8; object-fit: cover; object-position: top"></video>
+<span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #DDF77A"></span>
+<span style="position: absolute; top: 8px; left: 8px; background: #2D5BFF; color: #FFFFFF; border-radius: 999px; padding: 5px 11px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 15px">▶ 75K</span>
+</div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Xe điện gấp gọn</span>
+</a>
+
+</div>
+</div>
+<div style="max-width: 1240px; margin: 0 auto; padding: 26px 32px 14px; display: flex; justify-content: space-between; font-size: 14px; font-weight: 600; color: #3E4A6B"><span>Làm đẹp · Quảng cáo performance và nội dung thương hiệu mỹ phẩm</span><span style="color: #2D5BFF">Heyme</span></div>
+<div class="strip" data-play="s2" style="overflow: hidden">
+<div class="track rev" style="display: flex; width: max-content; gap: 14px; padding: 6px 7px 8px">
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-hero.mp4" autoplay muted loop playsinline preload="auto" aria-label="TVC ra mắt · Body gel C-Glow" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">TVC ra mắt · Body gel C-Glow</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-tan.mp4" autoplay muted loop playsinline preload="auto" aria-label="Teaser thương hiệu · &quot;Tan Dịu An&quot;" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Teaser thương hiệu · &quot;Tan Dịu An&quot;</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-gift.mp4" autoplay muted loop playsinline preload="auto" aria-label="TVC · Mở hộp quà" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">TVC · Mở hộp quà</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-bingo.mp4" autoplay muted loop playsinline preload="auto" aria-label="Thử thách Bingo Board 2026" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Thử thách Bingo Board 2026</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-splash.mp4" autoplay muted loop playsinline preload="auto" aria-label="TVC · Cảnh nước bắn" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">TVC · Cảnh nước bắn</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-an.mp4" autoplay muted loop playsinline preload="auto" aria-label="Teaser thương hiệu · thành phần thiên nhiên" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Teaser thương hiệu · thành phần thiên nhiên</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-giftfill.mp4" autoplay muted loop playsinline preload="auto" aria-label="TVC · Xếp hộp quà" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">TVC · Xếp hộp quà</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-hook.mp4" autoplay muted loop playsinline preload="auto" aria-label="Quảng cáo performance · hook 3 giây" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Quảng cáo performance · hook 3 giây</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-pour.mp4" autoplay muted loop playsinline preload="auto" aria-label="TVC · Chữ công dụng" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">TVC · Chữ công dụng</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-glow.mp4" autoplay muted loop playsinline preload="auto" aria-label="Teaser ra mắt · &quot;0% bết dính&quot;" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Teaser ra mắt · &quot;0% bết dính&quot;</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-bag.mp4" autoplay muted loop playsinline preload="auto" aria-label="TVC · Cảnh kết túi thương hiệu" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">TVC · Cảnh kết túi thương hiệu</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-grid.mp4" autoplay muted loop playsinline preload="auto" aria-label="Bingo · lưới sản phẩm chia màn hình" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Bingo · lưới sản phẩm chia màn hình</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-texture.mp4" autoplay muted loop playsinline preload="auto" aria-label="TVC · Thử kết cấu trên da" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">TVC · Thử kết cấu trên da</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-chat.mp4" autoplay muted loop playsinline preload="auto" aria-label="Teaser ra mắt · hook bong bóng chat" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Teaser ra mắt · hook bong bóng chat</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-reveal.mp4" autoplay muted loop playsinline preload="auto" aria-label="Quảng cáo performance · hé lộ sản phẩm" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Quảng cáo performance · hé lộ sản phẩm</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-hero.mp4" autoplay muted loop playsinline preload="auto" aria-label="TVC ra mắt · Body gel C-Glow" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">TVC ra mắt · Body gel C-Glow</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-tan.mp4" autoplay muted loop playsinline preload="auto" aria-label="Teaser thương hiệu · &quot;Tan Dịu An&quot;" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Teaser thương hiệu · &quot;Tan Dịu An&quot;</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-gift.mp4" autoplay muted loop playsinline preload="auto" aria-label="TVC · Mở hộp quà" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">TVC · Mở hộp quà</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-bingo.mp4" autoplay muted loop playsinline preload="auto" aria-label="Thử thách Bingo Board 2026" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Thử thách Bingo Board 2026</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-splash.mp4" autoplay muted loop playsinline preload="auto" aria-label="TVC · Cảnh nước bắn" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">TVC · Cảnh nước bắn</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-an.mp4" autoplay muted loop playsinline preload="auto" aria-label="Teaser thương hiệu · thành phần thiên nhiên" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Teaser thương hiệu · thành phần thiên nhiên</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-giftfill.mp4" autoplay muted loop playsinline preload="auto" aria-label="TVC · Xếp hộp quà" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">TVC · Xếp hộp quà</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-hook.mp4" autoplay muted loop playsinline preload="auto" aria-label="Quảng cáo performance · hook 3 giây" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Quảng cáo performance · hook 3 giây</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-pour.mp4" autoplay muted loop playsinline preload="auto" aria-label="TVC · Chữ công dụng" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">TVC · Chữ công dụng</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-glow.mp4" autoplay muted loop playsinline preload="auto" aria-label="Teaser ra mắt · &quot;0% bết dính&quot;" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Teaser ra mắt · &quot;0% bết dính&quot;</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-bag.mp4" autoplay muted loop playsinline preload="auto" aria-label="TVC · Cảnh kết túi thương hiệu" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">TVC · Cảnh kết túi thương hiệu</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-grid.mp4" autoplay muted loop playsinline preload="auto" aria-label="Bingo · lưới sản phẩm chia màn hình" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Bingo · lưới sản phẩm chia màn hình</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-texture.mp4" autoplay muted loop playsinline preload="auto" aria-label="TVC · Thử kết cấu trên da" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">TVC · Thử kết cấu trên da</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-chat.mp4" autoplay muted loop playsinline preload="auto" aria-label="Teaser ra mắt · hook bong bóng chat" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Teaser ra mắt · hook bong bóng chat</span>
+</div>
+
+
+<div class="lift" style="flex: 0 0 196px; display: flex; flex-direction: column; gap: 10px; padding: 8px 8px 12px; border-radius: 20px; background: #FFFFFF">
+<div style="position: relative; overflow: hidden; border-radius: 14px; background: #DCE5FF"><video class="kb" src="../img/hv-reveal.mp4" autoplay muted loop playsinline preload="auto" aria-label="Quảng cáo performance · hé lộ sản phẩm" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover"></video><span class="bar" style="position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: #2D5BFF"></span></div>
+<span style="padding: 0 4px; font-weight: 600; font-size: 14px; line-height: 1.35">Quảng cáo performance · hé lộ sản phẩm</span>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="lane-1" style="max-width: 1240px; margin: 0 auto; padding: 104px 32px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div class="rv" style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; color: #2D5BFF">Mảng 01 · Quảng cáo performance · Mỹ phẩm Heyme</span>
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(32px, 4.4vw, 54px); line-height: 1; letter-spacing: -0.03em">Video sinh ra để ra đơn</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3E4A6B">Một năm làm editor in-house cho thương hiệu: mỗi tuần 6–13 video quảng cáo hoàn chỉnh cho TikTok Shop, kiêm chạy ngân sách quảng cáo và vận hành gian hàng. Một video thắng mang về 100 triệu đồng.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #DCE4F7; font-size: 14px; font-weight: 500">Hook 3 giây</span>
+<span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #DCE4F7; font-size: 14px; font-weight: 500">Kịch bản đánh vào nỗi đau</span>
+<span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #DCE4F7; font-size: 14px; font-weight: 500">Quảng cáo upsell và combo</span>
+<span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #DCE4F7; font-size: 14px; font-weight: 500">Trước / sau</span>
+<span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #DCE4F7; font-size: 14px; font-weight: 500">Ngân sách TikTok Ads</span>
+<span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #DCE4F7; font-size: 14px; font-weight: 500">Vận hành TikTok Shop</span>
+<span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #DCE4F7; font-size: 14px; font-weight: 500">CTR, tỉ lệ giữ chân, chuyển đổi</span></div>
+</div>
+<div class="" data-play="l1" style="flex: 1.2 1 460px; min-width: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
+<div class="lift rv" style="grid-column: span 2; grid-row: span 2; border-radius: 22px; overflow: hidden"><video class="kb" src="../img/h-megasale.mp4" poster="../img/heyme-studio.jpg" autoplay muted loop playsinline preload="auto" aria-label="Quảng cáo studio mega sale Tết của Heyme" style="border-radius: inherit; display: block; width: 100%; height: 100%; object-fit: cover"></video></div>
+<div class="lift rv" style="border-radius: 22px; overflow: hidden"><video class="kb" src="../img/h-serum.mp4" autoplay muted loop playsinline preload="auto" aria-label="Clip serum tràm trà Heyme" style="border-radius: inherit; display: block; width: 100%; aspect-ratio: 1; object-fit: cover"></video></div>
+<div class="lift rv" style="border-radius: 22px; overflow: hidden"><video class="kb" src="../img/h-model.mp4" autoplay muted loop playsinline preload="auto" aria-label="Clip review serum Heyme" style="border-radius: inherit; display: block; width: 100%; aspect-ratio: 1; object-fit: cover"></video></div>
+</div>
+</section>
+
+<section id="lane-2" style="max-width: 1240px; margin: 0 auto; padding: 96px 32px 24px; display: flex; flex-wrap: wrap-reverse; gap: 48px; align-items: center">
+<div class="" data-play="l2" style="flex: 1.2 1 460px; min-width: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px">
+<div class="lift rv" style="border-radius: 22px; overflow: hidden"><video class="kb" src="../img/c-table.mp4" autoplay muted loop playsinline preload="auto" aria-label="Clip CNBUY: xưởng bàn tròn inox" style="border-radius: inherit; display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top"></video></div>
+<div class="lift rv" style="border-radius: 22px; overflow: hidden; transform: translateY(28px)"><video class="kb" src="../img/c-cabin.mp4" autoplay muted loop playsinline preload="auto" aria-label="Clip CNBUY: vận chuyển cabin phi thuyền" style="border-radius: inherit; display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top"></video></div>
+<div class="lift rv" style="border-radius: 22px; overflow: hidden"><video class="kb" src="../img/c-delivery.mp4" autoplay muted loop playsinline preload="auto" aria-label="Clip CNBUY: drone giao hàng trên phố" style="border-radius: inherit; display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: top"></video></div>
+</div>
+<div class="rv" style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; color: #2D5BFF">Mảng 02 · Video ngắn viral · CNBUY</span>
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(32px, 4.4vw, 54px); line-height: 1; letter-spacing: -0.03em">Cảnh xưởng khiến người xem không lướt qua nổi</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3E4A6B">Năm video mỗi ngày cho kênh 124K người theo dõi. Tôi chọn sản phẩm lạ, chưa từng thấy ở Việt Nam, viết lời thoại tiếng Việt và giữ chân người xem trong 3 giây đầu. Cứ khoảng 5 bình luận thì có 1 người hỏi giá.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #DCE4F7; font-size: 14px; font-weight: 500">Tìm nguồn Douyin</span>
+<span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #DCE4F7; font-size: 14px; font-weight: 500">Viết lời thoại tiếng Việt</span>
+<span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #DCE4F7; font-size: 14px; font-weight: 500">Khớp cảnh theo lời</span>
+<span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #DCE4F7; font-size: 14px; font-weight: 500">Nghiên cứu trend sản phẩm</span>
+<span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #DCE4F7; font-size: 14px; font-weight: 500">Thiết kế ảnh bìa</span>
+<span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #DCE4F7; font-size: 14px; font-weight: 500">5 video mỗi ngày</span>
+<span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #DCE4F7; font-size: 14px; font-weight: 500">Lấy ý tưởng từ bình luận</span></div>
+</div>
+</section>
+
+<section id="lane-3" style="max-width: 1240px; margin: 0 auto; padding: 96px 32px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div class="rv" style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; color: #2D5BFF">Mảng 03 · Sản xuất thương hiệu và studio</span>
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(32px, 4.4vw, 54px); line-height: 1; letter-spacing: -0.03em">Từ dựng đèn đến chỉnh màu cuối</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3E4A6B">Tôi vừa quay vừa dựng: setup ánh sáng studio, hướng dẫn diễn viên và chụp ảnh sản phẩm. Riêng thư viện Heyme đã có 12 dạng video, từ teaser 15 giây đến phim kể chuyện Tết.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #DCE4F7; font-size: 14px; font-weight: 500">Ánh sáng studio</span>
+<span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #DCE4F7; font-size: 14px; font-weight: 500">Quay ngoại cảnh</span>
+<span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #DCE4F7; font-size: 14px; font-weight: 500">Hướng dẫn diễn viên</span>
+<span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #DCE4F7; font-size: 14px; font-weight: 500">Chụp ảnh sản phẩm</span>
+<span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #DCE4F7; font-size: 14px; font-weight: 500">Premiere Pro</span>
+<span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #DCE4F7; font-size: 14px; font-weight: 500">After Effects</span>
+<span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #DCE4F7; font-size: 14px; font-weight: 500">Màu và âm thanh</span></div>
+</div>
+<div class="rv" style="flex: 1.2 1 460px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px">
+
+<div class="lift" style="padding: 16px; border-radius: 18px; background: #FFFFFF; border: 1px solid #DCE4F7; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 14px; color: #2D5BFF">01</span>
+<span style="font-weight: 600; font-size: 15px">Đánh vào nỗi đau</span>
+</div>
+
+
+<div class="lift" style="padding: 16px; border-radius: 18px; background: #FFFFFF; border: 1px solid #DCE4F7; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 14px; color: #2D5BFF">02</span>
+<span style="font-weight: 600; font-size: 15px">Upsell</span>
+</div>
+
+
+<div class="lift" style="padding: 16px; border-radius: 18px; background: #FFFFFF; border: 1px solid #DCE4F7; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 14px; color: #2D5BFF">03</span>
+<span style="font-weight: 600; font-size: 15px">Trước / sau</span>
+</div>
+
+
+<div class="lift" style="padding: 16px; border-radius: 18px; background: #FFFFFF; border: 1px solid #DCE4F7; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 14px; color: #2D5BFF">04</span>
+<span style="font-weight: 600; font-size: 15px">Kể chuyện</span>
+</div>
+
+
+<div class="lift" style="padding: 16px; border-radius: 18px; background: #FFFFFF; border: 1px solid #DCE4F7; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 14px; color: #2D5BFF">05</span>
+<span style="font-weight: 600; font-size: 15px">Quảng bá sản phẩm</span>
+</div>
+
+
+<div class="lift" style="padding: 16px; border-radius: 18px; background: #FFFFFF; border: 1px solid #DCE4F7; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 14px; color: #2D5BFF">06</span>
+<span style="font-weight: 600; font-size: 15px">Teaser</span>
+</div>
+
+
+<div class="lift" style="padding: 16px; border-radius: 18px; background: #FFFFFF; border: 1px solid #DCE4F7; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 14px; color: #2D5BFF">07</span>
+<span style="font-weight: 600; font-size: 15px">TVC</span>
+</div>
+
+
+<div class="lift" style="padding: 16px; border-radius: 18px; background: #FFFFFF; border: 1px solid #DCE4F7; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 14px; color: #2D5BFF">08</span>
+<span style="font-weight: 600; font-size: 15px">Lifestyle</span>
+</div>
+
+
+<div class="lift" style="padding: 16px; border-radius: 18px; background: #FFFFFF; border: 1px solid #DCE4F7; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 14px; color: #2D5BFF">09</span>
+<span style="font-weight: 600; font-size: 15px">Bắt trend</span>
+</div>
+
+
+<div class="lift" style="padding: 16px; border-radius: 18px; background: #FFFFFF; border: 1px solid #DCE4F7; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 14px; color: #2D5BFF">10</span>
+<span style="font-weight: 600; font-size: 15px">Giáo dục</span>
+</div>
+
+
+<div class="lift" style="padding: 16px; border-radius: 18px; background: #FFFFFF; border: 1px solid #DCE4F7; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 14px; color: #2D5BFF">11</span>
+<span style="font-weight: 600; font-size: 15px">Clip podcast</span>
+</div>
+
+
+<div class="lift" style="padding: 16px; border-radius: 18px; background: #FFFFFF; border: 1px solid #DCE4F7; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 14px; color: #2D5BFF">12</span>
+<span style="font-weight: 600; font-size: 15px">Chiến dịch mùa lễ</span>
+</div>
+
+</div>
+</section>
+
+<section id="lane-4" style="max-width: 1240px; margin: 0 auto; padding: 96px 32px 24px; display: flex; flex-direction: column; gap: 32px">
+<div class="rv" style="display: flex; flex-wrap: wrap; gap: 24px 48px; align-items: flex-end">
+<div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 16px">
+<span style="font-size: 14px; font-weight: 600; color: #2D5BFF">Mảng 04 · Dây chuyền video AI</span>
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(32px, 4.4vw, 54px); line-height: 1; letter-spacing: -0.03em">AI làm phần nặng. Tôi quyết định bản dựng.</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #3E4A6B">Tôi tự xây dây chuyền chạy ba kênh cùng lúc: CNBUY, thương hiệu logistics CNTRANS và kênh không lộ mặt của riêng tôi. Kịch bản, giọng đọc và dựng project được tự động hoá; hook, thứ tự cảnh và nhịp dựng vẫn do tôi quyết.</p>
+</div>
+<div style="flex: 1 1 360px; display: flex; flex-wrap: wrap; gap: 8px"><span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #DCE4F7; font-size: 14px; font-weight: 500">Claude và Claude Code</span>
+<span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #DCE4F7; font-size: 14px; font-weight: 500">OpenAI Codex</span>
+<span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #DCE4F7; font-size: 14px; font-weight: 500">Tự động hoá CapCut</span>
+<span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #DCE4F7; font-size: 14px; font-weight: 500">Giọng AI và nhân bản giọng</span>
+<span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #DCE4F7; font-size: 14px; font-weight: 500">Sản xuất hàng loạt</span>
+<span style="padding: 9px 14px; border-radius: 999px; background: #FFFFFF; border: 1px solid #DCE4F7; font-size: 14px; font-weight: 500">Lên kế hoạch đa kênh</span></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: stretch">
+
+<div class="rv" style="flex: 1 1 190px; min-width: 0; display: flex; flex-direction: column; gap: 10px; padding: 24px 22px; border-radius: 22px; background: #FFFFFF; color: #172447">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 34px; line-height: 1">01</span>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 21px">Nguồn</span>
+<span style="font-size: 15px; line-height: 1.5">Cảnh Douyin sắc nét, khớp với từng câu kịch bản.</span>
+</div>
+
+
+<div class="rv" style="flex: 1 1 190px; min-width: 0; display: flex; flex-direction: column; gap: 10px; padding: 24px 22px; border-radius: 22px; background: #E6EDFF; color: #172447">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 34px; line-height: 1">02</span>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 21px">Kịch bản</span>
+<span style="font-size: 15px; line-height: 1.5">Một tuần lời thoại mở bằng hook, viết nháp cùng Claude.</span>
+</div>
+
+
+<div class="rv" style="flex: 1 1 190px; min-width: 0; display: flex; flex-direction: column; gap: 10px; padding: 24px 22px; border-radius: 22px; background: #DCE5FF; color: #172447">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 34px; line-height: 1">03</span>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 21px">Giọng đọc</span>
+<span style="font-size: 15px; line-height: 1.5">Giọng AI hoặc giọng nhân bản, một lượt là sạch.</span>
+</div>
+
+
+<div class="rv" style="flex: 1 1 190px; min-width: 0; display: flex; flex-direction: column; gap: 10px; padding: 24px 22px; border-radius: 22px; background: #2D5BFF; color: #FFFFFF">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 34px; line-height: 1">04</span>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 21px">Dựng</span>
+<span style="font-size: 15px; line-height: 1.5">Codex dựng project CapCut; tôi sắp thứ tự cảnh.</span>
+</div>
+
+
+<div class="rv" style="flex: 1 1 190px; min-width: 0; display: flex; flex-direction: column; gap: 10px; padding: 24px 22px; border-radius: 22px; background: #DDF77A; color: #263300">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 34px; line-height: 1">05</span>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 21px">Đánh giá</span>
+<span style="font-size: 15px; line-height: 1.5">Tỉ lệ giữ chân và bình luận định hướng lô video tiếp theo.</span>
+</div>
+
+</div>
+</section>
+
+<section id="experience" style="max-width: 1240px; margin: 0 auto; padding: 104px 32px 32px; display: flex; flex-wrap: wrap; gap: 40px">
+<div class="rv" style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 14px">
+<span style="font-size: 14px; font-weight: 600; color: #2D5BFF">Kinh nghiệm</span>
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(34px, 4.4vw, 54px); line-height: 1; letter-spacing: -0.035em">Hai năm làm video ngắn</h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #56627F">Cử nhân Quản trị Kinh doanh, Đại học Thăng Long (2021–2025). Tiếng Anh giao tiếp công việc.</p>
+</div>
+<div style="flex: 2 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+
+<div class="rv" style="display: flex; flex-wrap: wrap; gap: 6px 28px; padding: 22px 24px; border-radius: 20px; background: #FFFFFF; border: 1px solid #DCE4F7">
+<span style="flex: 0 0 160px; font-size: 14px; font-weight: 600; color: #2D5BFF">03/2026 – nay</span>
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 21px">Video Editor <span style="color: #56627F; font-weight: 600">· Flyer VN</span></span>
+<span style="font-size: 15px; line-height: 1.55; color: #3E4A6B">Kênh TikTok CNBUY và CNTRANS: viết kịch bản, tìm nguồn và dựng tới 18 video mỗi ngày trên dây chuyền AI do tôi xây.</span>
+</div>
+</div>
+
+
+<div class="rv" style="display: flex; flex-wrap: wrap; gap: 6px 28px; padding: 22px 24px; border-radius: 20px; background: #FFFFFF; border: 1px solid #DCE4F7">
+<span style="flex: 0 0 160px; font-size: 14px; font-weight: 600; color: #2D5BFF">02/2025 – 02/2026</span>
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 21px">Content và Video <span style="color: #56627F; font-weight: 600">· Heyme</span></span>
+<span style="font-size: 15px; line-height: 1.55; color: #3E4A6B">Quay studio và ngoại cảnh, dựng quảng cáo performance, chạy TikTok Ads và TikTok Shop cho thương hiệu mỹ phẩm.</span>
+</div>
+</div>
+
+
+<div class="rv" style="display: flex; flex-wrap: wrap; gap: 6px 28px; padding: 22px 24px; border-radius: 20px; background: #FFFFFF; border: 1px solid #DCE4F7">
+<span style="flex: 0 0 160px; font-size: 14px; font-weight: 600; color: #2D5BFF">10/2024 – 01/2025</span>
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 21px">Content Marketing <span style="color: #56627F; font-weight: 600">· DT Group</span></span>
+<span style="font-size: 15px; line-height: 1.55; color: #3E4A6B">Viết content SEO cho web, Facebook và TikTok; tìm khách hàng tiềm năng và bán hàng.</span>
+</div>
+</div>
+
+
+<div class="rv" style="display: flex; flex-wrap: wrap; gap: 6px 28px; padding: 22px 24px; border-radius: 20px; background: #FFFFFF; border: 1px solid #DCE4F7">
+<span style="flex: 0 0 160px; font-size: 14px; font-weight: 600; color: #2D5BFF">03 – 09/2024</span>
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 21px">Thực tập Marketing <span style="color: #56627F; font-weight: 600">· Suon Muoi</span></span>
+<span style="font-size: 15px; line-height: 1.55; color: #3E4A6B">Theo dõi khuyến mãi trên app giao đồ ăn và nghiên cứu khách hàng.</span>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="contact" style="max-width: 1240px; margin: 0 auto; padding: 96px 32px 64px">
+<div class="rv" style="border-radius: 36px; background: #2D5BFF; color: #FFFFFF; padding: clamp(36px, 6vw, 80px); display: flex; flex-wrap: wrap; gap: 36px; justify-content: space-between; align-items: flex-end">
+<div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(44px, 6.2vw, 92px); line-height: 0.94; letter-spacing: -0.04em">Cần video <span style="color: #DDF77A">ra kết quả</span>?</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.55; color: #E6EDFF">Sẵn sàng nhận việc full-time từ xa với thương hiệu và agency. Liên hệ qua email hoặc điện thoại.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px; font-size: 17px">
+<a class="btn" href="mailto:trngoctien0505@gmail.com" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 24px; border-radius: 999px; background: #DDF77A; color: #172447; font-weight: 600">trngoctien0505@gmail.com</a>
+<a href="https://www.tiktok.com/@cnbuy_app" style="color: #FFFFFF">tiktok.com/@cnbuy_app ↗</a>
+<span>+84 369 839 692</span>
+</div>
+</div>
+<p style="margin: 24px 0 0; font-size: 13px; color: #56627F">© 2026 Trần Ngọc Tiến. Sản phẩm thương hiệu được trưng bày cho mục đích portfolio.</p>
+</section>
+
+</div>
+<script>
+(function(){
+  var els = document.querySelectorAll('[data-play]');
+  if (!('IntersectionObserver' in window)) { els.forEach(function(el){ el.classList.add('on'); }); return; }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } });
+  }, { threshold: 0.35 });
+  els.forEach(function(el){ io.observe(el); });
+})();
+</script>
+</body>
+</html>
